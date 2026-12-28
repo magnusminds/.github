@@ -2,9 +2,11 @@
   <img src="https://www.magnusminds.net/images/logo-horizontal.webp" width="350" alt="MagnusMinds IT Solution logo"/>
 </p>
 
-<h1 align="center">MagnusMinds: .NET, Azure, AI and Cloud Software Engineering</h1>
+<h1 align="center">MagnusMinds – Enterprise Software, AI &amp; Cloud Engineering</h1>
 
-MagnusMinds IT Solution builds, modernizes and scales business software: enterprise applications, AI-powered products, cloud-native platforms, APIs and data solutions.
+MagnusMinds is a software engineering company specializing in .NET application development, Microsoft Azure cloud solutions, AI-powered applications, enterprise integrations, microservices architecture and DevOps automation.
+
+We build scalable enterprise applications, intelligent automation solutions and cloud-native platforms that help businesses modernize their technology infrastructure.
 
 [Website](https://www.magnusminds.net) · [Case studies](https://www.magnusminds.net/case-studies) · [LinkedIn](https://www.linkedin.com/company/magnusmind) · [Contact us](https://www.magnusminds.net/contact-us) · [sales@magnusminds.net](mailto:sales@magnusminds.net)
 
@@ -16,7 +18,7 @@ MagnusMinds IT Solution builds, modernizes and scales business software: enterpr
 | AI engineering | Generative AI, LLM integration, AI agents | [AI development](https://www.magnusminds.net/ai-development-services), [AI agent development](https://www.magnusminds.net/ai-agent-development-services) |
 | Cloud engineering | Microsoft Azure, AWS, cloud migration | [Azure cloud consulting](https://www.magnusminds.net/azure-cloud-consulting-services), [Azure migration](https://www.magnusminds.net/azure-cloud-migration-services) |
 | DevOps | CI/CD, infrastructure automation, monitoring, Docker | [CI/CD](https://www.magnusminds.net/continuous-integration-deployment-development), [Infrastructure automation](https://www.magnusminds.net/infrastructure-automation-development) |
-| APIs and web | REST, GraphQL, Angular, React | [REST API development](https://www.magnusminds.net/rest-api-development-services-company) |
+| Architecture, APIs and web | Microservices, enterprise integrations, REST, GraphQL, Angular, React | [REST API development](https://www.magnusminds.net/rest-api-development-services-company) |
 | Data and Microsoft platform | SQL Server, Power BI, Microsoft Fabric, Power Apps | [Power BI consulting](https://www.magnusminds.net/power-bi-consulting-services), [Data engineering](https://www.magnusminds.net/data-engineering-services) |
 
 ## Featured projects
