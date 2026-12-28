@@ -1,44 +1,42 @@
 <p align="center">
-  <img src="https://www.magnusminds.net/images/logo-horizontal.webp" width="350" alt="MagnusMinds Logo"/>
+  <img src="https://www.magnusminds.net/images/logo-horizontal.webp" width="350" alt="MagnusMinds IT Solution logo"/>
 </p>
 
-<h1 align="center">Welcome to MagnusMinds 👋</h1>
+<h1 align="center">MagnusMinds: .NET, Azure, AI and Cloud Software Engineering</h1>
 
-<p align="center">
-  🚀 Driving Digital Transformation | 💼 Enterprise Solutions | 🌐 Cloud Transformation
-</p>
+MagnusMinds IT Solution builds, modernizes and scales business software: enterprise applications, AI-powered products, cloud-native platforms, APIs and data solutions.
 
----
+[Website](https://www.magnusminds.net) · [Case studies](https://www.magnusminds.net/case-studies) · [LinkedIn](https://www.linkedin.com/company/magnusmind) · [Contact us](https://www.magnusminds.net/contact-us) · [sales@magnusminds.net](mailto:sales@magnusminds.net)
 
-## 🌟 About Us
+## Technical expertise
 
-At **MagnusMinds**, we are a leading technology company specializing in delivering innovative and high-quality IT solutions. Our team of experts is dedicated to providing businesses with cutting-edge technology to drive growth and efficiency.
+| Area | What we work with | Services |
+|---|---|---|
+| .NET engineering | C#, ASP.NET Core, Web API, Blazor | [.NET Core development](https://www.magnusminds.net/dot-net-core-development-services-company) |
+| AI engineering | Generative AI, LLM integration, AI agents | [AI development](https://www.magnusminds.net/ai-development-services), [AI agent development](https://www.magnusminds.net/ai-agent-development-services) |
+| Cloud engineering | Microsoft Azure, AWS, cloud migration | [Azure cloud consulting](https://www.magnusminds.net/azure-cloud-consulting-services), [Azure migration](https://www.magnusminds.net/azure-cloud-migration-services) |
+| DevOps | CI/CD, infrastructure automation, monitoring, Docker | [CI/CD](https://www.magnusminds.net/continuous-integration-deployment-development), [Infrastructure automation](https://www.magnusminds.net/infrastructure-automation-development) |
+| APIs and web | REST, GraphQL, Angular, React | [REST API development](https://www.magnusminds.net/rest-api-development-services-company) |
+| Data and Microsoft platform | SQL Server, Power BI, Microsoft Fabric, Power Apps | [Power BI consulting](https://www.magnusminds.net/power-bi-consulting-services), [Data engineering](https://www.magnusminds.net/data-engineering-services) |
 
-🔗 [Visit our website](https://magnusminds.net) | 📬 [Sales@magnusminds.net](mailto:sales@magnusminds.net)
+## Featured projects
 
----
+| Project | What it shows |
+|---|---|
+| [PIDA: Project Intelligence & Development Agent](https://github.com/magnusminds/PIDA_Multi_Agent_Project_Intelligence_Starter_Kit) | Skills and subagents that help AI coding agents audit, document, plan and implement work in a repository |
+| [.NET Aspire sample](https://github.com/magnusminds/DotnetDay-7-Aspire) | .NET 9 Blazor front end and minimal API with Redis output caching and OpenTelemetry |
+| [E-commerce API with MongoDB](https://github.com/magnusminds/DEMO-ECommAPI) | ASP.NET Core 8 Web API and Angular 17 client using the repository pattern |
+| [Binary String Analyser](https://github.com/magnusminds/DemoBinaryStringAnalyser) | LINQ and for-loop implementations compared in C#, with MSTest unit tests |
+| [GitHub Notifier](https://github.com/magnusminds/Github-Notification-Chrome-Extention) | Chrome (Manifest V3) extension for GitHub notifications |
+| [Slack Last Message Time](https://github.com/magnusminds/Slack-Extensions) | Chrome extension that shows last-message times in the Slack sidebar |
 
-## 🧩 Our Core Services
+## Company at a glance
 
-- **Custom Software Development**
-- **Web & Mobile App Development**
-- **Cloud Solutions (Azure & AWS)**
-- **DevOps Services**
-- **AI & Machine Learning**
-- **E-commerce Solutions**
-- **Digital Transformation Consulting**
+| Projects delivered | Clients served | Tech experts |
+|---|---|---|
+| 400+ | 200+ | 80+ |
 
----
-
-## 📈 Impact in Numbers
-
-| 🚀 Projects Delivered | 🌍 Clients Served | 🧠 Tech Experts |
-|----------------------|------------------|----------------|
-| 400+                 | 200+             | 80+            |
-
----
- 
-## 🏆 Recognitions & 📢 Accreditations
+## Recognitions
 
 <p align="center">
   <a href="https://www.upwork.com/agencies/magnusminds/" target="_blank">
@@ -61,8 +59,6 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
 <p align="center">
   🏆 Trusted by global platforms like Clutch, Upwork, and ReputedFirms for consistent excellence in IT services.
 </p>
-
----
 
 ## 🌐 Industries We Serve
 
@@ -211,7 +207,9 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
 ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) 
 ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) 
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) 
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+
+---
 
 ## 🤝 Connect With Us
 
@@ -223,7 +221,9 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
   <a href="https://twitter.com/magnusminds"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
 </p>
 
-## 💪 Developers & People 
+---
+
+## Developers 
 
 [![Github Badge](https://img.shields.io/badge/-@mm--kishanp-321?style=flat&logo=Github&logoColor=white)](https://github.com/mm-kishanp)
 [![Github Badge](https://img.shields.io/badge/-@lakshyafr-654?style=flat&logo=Github&logoColor=white)](https://github.com/lakshya-fr)
@@ -252,12 +252,8 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
 [![Github Badge](https://img.shields.io/badge/-@mm--srinug-963?style=flat&logo=Github&logoColor=white)](https://github.com/mm-srinug) 
 [![Github Badge](https://img.shields.io/badge/-@mm--harshp-249?style=flat&logo=Github&logoColor=white)](https://github.com/mmharshp) 
 [![Github Badge](https://img.shields.io/badge/-@mm--jeet-319?style=flat&logo=Github&logoColor=white)](https://github.com/mmjeet) 
-[![Github Badge](https://img.shields.io/badge/-@tejasnshah13-495?style=flat&logo=Github&logoColor=white)](https://github.com/tejasnshah13)   
+[![Github Badge](https://img.shields.io/badge/-@tejasnshah13-495?style=flat&logo=Github&logoColor=white)](https://github.com/tejasnshah13)
 
----
+## Work with us
 
-<p align="center">
-  <img src="https://www.magnusminds.net/images/gallery/employee_perks_image_magnusminds.png" width="500" alt="Team Success"/>
-</p>
-
-<p align="center"><b>Let's build something extraordinary together. 🚀</b></p>
+Have a software engineering challenge? [Tell us about it](https://www.magnusminds.net/contact-us). Looking to join the team? See [careers](https://www.magnusminds.net/careers).
