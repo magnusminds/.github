@@ -1,44 +1,44 @@
 <p align="center">
-  <img src="https://www.magnusminds.net/images/logo-horizontal.webp" width="350" alt="MagnusMinds Logo"/>
+  <img src="https://www.magnusminds.net/images/logo-horizontal.webp" width="350" alt="MagnusMinds IT Solution logo"/>
 </p>
 
-<h1 align="center">Welcome to MagnusMinds 👋</h1>
+<h1 align="center">MagnusMinds: .NET, Azure, AI and Cloud Software Engineering</h1>
 
-<p align="center">
-  🚀 Driving Digital Transformation | 💼 Enterprise Solutions | 🌐 Cloud Transformation
-</p>
+MagnusMinds IT Solution builds, modernizes and scales business software: enterprise applications, AI-powered products, cloud-native platforms, APIs and data solutions.
 
----
+[Website](https://www.magnusminds.net) · [Case studies](https://www.magnusminds.net/case-studies) · [LinkedIn](https://www.linkedin.com/company/magnusmind) · [Contact us](https://www.magnusminds.net/contact-us) · [sales@magnusminds.net](mailto:sales@magnusminds.net)
 
-## 🌟 About Us
+## Technical expertise
 
-At **MagnusMinds**, we are a leading technology company specializing in delivering innovative and high-quality IT solutions. Our team of experts is dedicated to providing businesses with cutting-edge technology to drive growth and efficiency.
+| Area | What we work with | Services |
+|---|---|---|
+| .NET engineering | C#, ASP.NET Core, Web API, Blazor | [.NET Core development](https://www.magnusminds.net/dot-net-core-development-services-company) |
+| AI engineering | Generative AI, LLM integration, AI agents | [AI development](https://www.magnusminds.net/ai-development-services), [AI agent development](https://www.magnusminds.net/ai-agent-development-services) |
+| Cloud engineering | Microsoft Azure, AWS, cloud migration | [Azure cloud consulting](https://www.magnusminds.net/azure-cloud-consulting-services), [Azure migration](https://www.magnusminds.net/azure-cloud-migration-services) |
+| DevOps | CI/CD, infrastructure automation, monitoring, Docker | [CI/CD](https://www.magnusminds.net/continuous-integration-deployment-development), [Infrastructure automation](https://www.magnusminds.net/infrastructure-automation-development) |
+| APIs and web | REST, GraphQL, Angular, React | [REST API development](https://www.magnusminds.net/rest-api-development-services-company) |
+| Data and Microsoft platform | SQL Server, Power BI, Microsoft Fabric, Power Apps | [Power BI consulting](https://www.magnusminds.net/power-bi-consulting-services), [Data engineering](https://www.magnusminds.net/data-engineering-services) |
 
-🔗 [Visit our website](https://magnusminds.net) | 📬 [Sales@magnusminds.net](mailto:sales@magnusminds.net)
+## Featured projects
 
----
+| Project | What it shows |
+|---|---|
+| [PIDA: Project Intelligence & Development Agent](https://github.com/magnusminds/PIDA_Multi_Agent_Project_Intelligence_Starter_Kit) | Skills and subagents that help AI coding agents audit, document, plan and implement work in a repository |
+| [.NET Aspire sample](https://github.com/magnusminds/DotnetDay-7-Aspire) | .NET 9 Blazor front end and minimal API with Redis output caching and OpenTelemetry |
+| [E-commerce API with MongoDB](https://github.com/magnusminds/DEMO-ECommAPI) | ASP.NET Core 8 Web API and Angular 17 client using the repository pattern |
+| [Binary String Analyser](https://github.com/magnusminds/DemoBinaryStringAnalyser) | LINQ and for-loop implementations compared in C#, with MSTest unit tests |
+| [GitHub Notifier](https://github.com/magnusminds/Github-Notification-Chrome-Extention) | Chrome (Manifest V3) extension for GitHub notifications |
+| [Slack Last Message Time](https://github.com/magnusminds/Slack-Extensions) | Chrome extension that shows last-message times in the Slack sidebar |
 
-## 🧩 Our Core Services
+## Company at a glance
 
-- **Custom Software Development**
-- **Web & Mobile App Development**
-- **Cloud Solutions (Azure & AWS)**
-- **DevOps Services**
-- **AI & Machine Learning**
-- **E-commerce Solutions**
-- **Digital Transformation Consulting**
+| Projects delivered | Clients served | Tech experts |
+|---|---|---|
+| 400+ | 200+ | 80+ |
 
----
+**Industries:** healthcare, fintech, e-commerce, manufacturing, EdTech, real estate, gaming, logistics, travel and hospitality.
 
-## 📈 Impact in Numbers
-
-| 🚀 Projects Delivered | 🌍 Clients Served | 🧠 Tech Experts |
-|----------------------|------------------|----------------|
-| 400+                 | 200+             | 80+            |
-
----
- 
-## 🏆 Recognitions & 📢 Accreditations
+## Recognitions
 
 <p align="center">
   <a href="https://www.upwork.com/agencies/magnusminds/" target="_blank">
@@ -62,168 +62,7 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
   🏆 Trusted by global platforms like Clutch, Upwork, and ReputedFirms for consistent excellence in IT services.
 </p>
 
----
-
-## 🌐 Industries We Serve
-
-- 🏥 Healthcare
-- 💰 Fintech
-- 🛒 E-commerce
-- 🏗️ Manufacturing
-- 🎓 EdTech
-- 🏢 Real Estate
-- 🎮 Gaming
-- 🚚 Logistics
-- ✈️ Travel & Hospitality
-
----
-
-## 📊 Primary Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PowerApps-742774?style=for-the-badge&logo=powerapps&logoColor=white"/>
-</p>
- 
-
-## 💻 Secondary Tech Stack:
-#### LANGUAGES
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) 
-![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) 
-
-#### HOSTING/SAAS
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) 
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-#### FRAMEWORKS, PLATFORMS & LIBRARIES
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) 
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white) 
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 
-![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) 
-![Gulp](https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) 
-![Less](https://img.shields.io/badge/less-2B4C80?style=for-the-badge&logo=less&logoColor=white) 
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) 
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) 
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) 
-![Xamarin](https://img.shields.io/badge/Xamarin-3199DC?style=for-the-badge&logo=xamarin&logoColor=white) 
-![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) 
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) 
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) 
-![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white)
-
-#### SERVERS
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) 
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) 
-![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
-
-#### DATABASES / ORM
-![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) 
-![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) 
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) 
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) 
-
-#### DESIGN
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) 
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) 
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) 
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) 
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) 
-
-#### ML/DL
-![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-
-#### CI/CD VCS
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) 
-![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) 
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-
-#### OTHER
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) 
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) 
-![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) 
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
-![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) 
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) 
-![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) 
-![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) 
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) 
-
-## 🤝 Connect With Us
-
-<p align="left">
-  <a href="https://magnusminds.net"><img src="https://img.shields.io/badge/Website-Visit-blue?style=flat-square&logo=google-chrome" /></a>
-  <a href="https://www.linkedin.com/company/magnusmind"><img src="https://img.shields.io/badge/LinkedIn-Follow-blue?style=flat-square&logo=linkedin" /></a>
-  <a href="https://www.facebook.com/MagnusMinds-112542050093975"><img src="https://img.shields.io/badge/Facebook-Like-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/magnusminds_it_solution"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-  <a href="https://twitter.com/magnusminds"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
-</p>
-
-## 💪 Developers & People 
+## Developers 
 
 [![Github Badge](https://img.shields.io/badge/-@mm--kishanp-321?style=flat&logo=Github&logoColor=white)](https://github.com/mm-kishanp)
 [![Github Badge](https://img.shields.io/badge/-@lakshyafr-654?style=flat&logo=Github&logoColor=white)](https://github.com/lakshya-fr)
@@ -252,12 +91,10 @@ At **MagnusMinds**, we are a leading technology company specializing in deliveri
 [![Github Badge](https://img.shields.io/badge/-@mm--srinug-963?style=flat&logo=Github&logoColor=white)](https://github.com/mm-srinug) 
 [![Github Badge](https://img.shields.io/badge/-@mm--harshp-249?style=flat&logo=Github&logoColor=white)](https://github.com/mmharshp) 
 [![Github Badge](https://img.shields.io/badge/-@mm--jeet-319?style=flat&logo=Github&logoColor=white)](https://github.com/mmjeet) 
-[![Github Badge](https://img.shields.io/badge/-@tejasnshah13-495?style=flat&logo=Github&logoColor=white)](https://github.com/tejasnshah13)   
+[![Github Badge](https://img.shields.io/badge/-@tejasnshah13-495?style=flat&logo=Github&logoColor=white)](https://github.com/tejasnshah13)
 
----
+## Work with us
 
-<p align="center">
-  <img src="https://www.magnusminds.net/images/gallery/employee_perks_image_magnusminds.png" width="500" alt="Team Success"/>
-</p>
+Have a software engineering challenge? [Tell us about it](https://www.magnusminds.net/contact-us). Looking to join the team? See [careers](https://www.magnusminds.net/careers).
 
-<p align="center"><b>Let's build something extraordinary together. 🚀</b></p>
+[Facebook](https://www.facebook.com/MagnusMinds-112542050093975) · [Instagram](https://www.instagram.com/magnusminds_it_solution) · [X (Twitter)](https://twitter.com/magnusminds)
